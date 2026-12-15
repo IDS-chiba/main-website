@@ -684,3 +684,17 @@ footer {
   .stage-photo-row { gap: 6px; }
 }
 
+
+/* ===== フロアマップ（見取り図） ===== */
+.floor-map {
+  max-width: 640px;
+  margin: 0 auto;
+}
+.floor-map img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 16px;
+  border: 1px solid var(--border);
+  cursor: zoom-in;
+}
